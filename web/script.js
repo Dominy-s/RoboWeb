@@ -1,4 +1,5 @@
-const apiUrl = 'https://api.example.com';
+// endereço do servidor (projeto servidornuvem); troque pela URL onde ele estiver hospedado
+const apiUrl = 'http://localhost:3000';
 
 const leftButton = document.getElementById('left-button');
 const rightButton = document.getElementById('right-button');
